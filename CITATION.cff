@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository and the TCGA SpliceSeq data resource."
+title: "Alternative RNA Splicing Across Pathologic Stages in TCGA Breast Cancer"
+authors:
+  - family-names: "Reddy"
+    given-names: "N. Hamsa Nandini"
+type: software
